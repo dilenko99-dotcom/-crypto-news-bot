@@ -1,0 +1,14 @@
+v: 0
+services:
+  - name: crypto-news-bot
+    engine: python3.11
+    src: .
+    # Установка зависимостей
+    prepare:
+      - pip install -r requirements.txt
+    # Запуск веба + бота (бот стартует в фоне внутри bot_space.py)
+    run: python bot_space.py
+    env:
+      - name: BOT_TOKEN
+        description: "Telegram bot token from BotFather"
+        required: true

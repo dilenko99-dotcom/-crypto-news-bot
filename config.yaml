@@ -1,0 +1,91 @@
+# config.yaml для bot_v10.py — добавлены Influencers (официальные аккаунты X/Twitter через RSS-зеркало)
+
+poll_interval_sec_min: 20
+poll_interval_sec_max: 45
+max_age_hours: 24
+ignore_old_on_first_run: true
+
+sources:
+  # Биржи / официальные анонсы
+  - type: rss
+    name: Binance Announcements (RSS)
+    url: https://www.binance.com/en/support/announcement/rss
+  - type: rss
+    name: Coinbase Blog
+    url: https://www.coinbase.com/blog/rss
+  - type: rss
+    name: Kraken Blog
+    url: https://blog.kraken.com/feed
+  - type: rss
+    name: OKX Newsroom
+    url: https://www.okx.com/rss
+
+  # Эмитенты стейблкоинов / фин. инфраструктура
+  - type: rss
+    name: Tether Blog
+    url: https://tether.to/feed/
+  - type: rss
+    name: Circle Blog
+    url: https://www.circle.com/blog/rss.xml
+
+  # L1/L2 / статус и апгрейды сетей
+  - type: rss
+    name: Ethereum Blog
+    url: https://blog.ethereum.org/feed.xml
+  - type: rss
+    name: Solana Status
+    url: https://status.solana.com/history.atom
+  - type: rss
+    name: Polygon Blog
+    url: https://blog.polygon.technology/rss/
+  - type: rss
+    name: Arbitrum Blog
+    url: https://arbitrum.foundation/blog/rss.xml
+  - type: rss
+    name: Optimism Blog
+    url: https://blog.optimism.io/feed
+  - type: rss
+    name: Chainlink Blog
+    url: https://blog.chain.link/rss/
+
+  # Регуляторы
+  - type: rss
+    name: SEC Press Releases
+    url: https://www.sec.gov/news/pressreleases.rss
+  - type: rss
+    name: CFTC Press Releases
+    url: https://www.cftc.gov/PressRoom/PressReleases/rss.xml
+
+  # Надёжные агрегаторы/исследования
+  - type: rss
+    name: Messari Intel
+    url: https://messari.io/rss
+  - type: rss
+    name: DeFiLlama News
+    url: https://defillama.com/news/rss
+
+  # Influencers (официальные аккаунты X/Twitter через открытое RSS-зеркало)
+  - type: rss
+    name: Elon Musk (X)
+    url: https://nitter.net/elonmusk/rss
+  - type: rss
+    name: Donald Trump (X)
+    url: https://nitter.net/realDonaldTrump/rss
+  - type: rss
+    name: CZ Binance (X)
+    url: https://nitter.net/cz_binance/rss
+  - type: rss
+    name: Vitalik Buterin (X)
+    url: https://nitter.net/VitalikButerin/rss
+  - type: rss
+    name: Justin Sun (X)
+    url: https://nitter.net/justinsuntron/rss
+  - type: rss
+    name: Michael Saylor (X)
+    url: https://nitter.net/saylor/rss
+  - type: rss
+    name: Nayib Bukele (X)
+    url: https://nitter.net/nayibbukele/rss
+  - type: rss
+    name: BlackRock (X)
+    url: https://nitter.net/BlackRock/rss
